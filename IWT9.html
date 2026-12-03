@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        /* Navigation styling */
+        nav {
+            background-color: #333;
+            padding: 10px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+        /* Portal Card Layout */
+        .portal-card {
+            background-color: white;
+            border: 1px solid #ccc;
+            padding: 20px;
+            margin-top: 15px;
+            width: 400px;
+        }
+        /* Feedback Message */
+        .feedback-msg {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 10px;
+            border: 1px solid #c3e6cb;
+            margin-bottom: 15px;
+        }
+        /* Button styling */
+        input[type="submit"] {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 8px 14px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Courses</a>
+        <a href="#">Results</a>
+    </nav>
+
+    <!-- Content Section -->
+    <div class="portal-card">
+        <!-- Success Feedback Message -->
+        <div class="feedback-msg">
+            Login Successful! Welcome, Jobanpreet Singh (2610990645).
+        </div>
+
+        <h2>Course Query</h2>
+        <form>
+            <label>Subject Name:</label><br>
+            <input type="text" value="Introduction to Web Technology"><br><br>
+
+            <label>Message:</label><br>
+            <textarea rows="3" cols="30"></textarea><br><br>
+
+            <input type="submit" value="Send Message">
+        </form>
+    </div>
+</body>
+</html>
+

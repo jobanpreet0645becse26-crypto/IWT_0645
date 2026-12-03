@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Styling Methods</title>
+
+    <!-- Internal CSS (Includes rules formerly in external style.css) -->
+    <style>
+        body {
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        .external-text {
+            color: darkblue;
+            font-size: 18px;
+        }
+
+        h1 {
+            color: green;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        .internal-text {
+            color: darkred;
+            font-size: 16px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Introduction to Web Technology</h1>
+    <p>Student Name: <b>Jobanpreet Singh</b> | Roll No: <b>2610990645</b></p>
+
+    <!-- Styled via Internal CSS -->
+    <p class="internal-text">This paragraph is styled using Internal CSS.</p>
+
+    <!-- Styled via CSS Class (formerly External CSS) -->
+    <p class="external-text">This paragraph is styled using External CSS.</p>
+
+    <!-- Styled via Inline CSS -->
+    <p style="color: purple; font-size: 16px; text-decoration: underline;">
+        This paragraph is styled using Inline CSS.
+    </p>
+</body>
+</html>

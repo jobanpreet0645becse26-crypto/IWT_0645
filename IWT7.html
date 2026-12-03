@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Validated Registration Form</title>
+</head>
+<body>
+    <h1>Student Registration with Validation</h1>
+    <p>Student Name: Jobanpreet Singh | Roll No: 2610990645</p>
+
+    <form>
+        <!-- Required text with minlength and maxlength -->
+        <label>Full Name (Required, 3 to 20 letters):</label><br>
+        <input type="text" name="fname" required minlength="3" maxlength="20"><br><br>
+
+        <!-- Roll Number with exact 10 digits pattern -->
+        <label>Roll Number (10 digits):</label><br>
+        <input type="text" name="roll" required pattern="[0-9]{10}" placeholder="2610990645"><br><br>
+
+        <!-- Email validation -->
+        <label>Email Address:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <!-- Age with min and max bounds -->
+        <label>Age (Between 17 and 30):</label><br>
+        <input type="number" name="age" min="17" max="30" required><br><br>
+
+        <input type="submit" value="Submit Form">
+    </form>
+</body>
+</html>

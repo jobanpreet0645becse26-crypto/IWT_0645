@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors and Specificity</title>
+    <style>
+        /* 1. Inheritance: Child elements inherit font and color from container */
+        .container {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        /* 2. Element Selector */
+        h2 {
+            color: darkblue;
+        }
+
+        /* 3. Class Selector */
+        .profile-box {
+            background-color: #f0f0f0;
+            padding: 15px;
+            width: 320px;
+        }
+
+        /* 4. ID Selector (Higher Specificity than Class) */
+        #student-card {
+            border: 2px solid green;
+        }
+
+        /* 5. Attribute Selector */
+        input[type="text"] {
+            border: 1px solid gray;
+            padding: 5px;
+        }
+
+        /* 6. Combined Selector (Descendant Selector) */
+        ul.info-list li {
+            color: purple;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Class and ID combined to demonstrate specificity -->
+        <div class="profile-box" id="student-card">
+            <h2>Student Profile</h2>
+            
+            <label>Name:</label>
+            <input type="text" value="Jobanpreet Singh" readonly><br><br>
+
+            <ul class="info-list">
+                <li>Roll No: 2610990645</li>
+                <li>Course: Introduction to Web Technology</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

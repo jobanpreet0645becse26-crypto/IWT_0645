@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Accessible Webpage</title>
+</head>
+<body>
+    <!-- Header with accessible landmark role -->
+    <header role="banner">
+        <h1>Accessible College Portal</h1>
+        <p>Student: Jobanpreet Singh | Roll No: 2610990645</p>
+    </header>
+
+    <!-- Navigation with clear aria-label -->
+    <nav role="navigation" aria-label="Main Navigation">
+        <ul>
+            <li><a href="#search-section">Search Section</a></li>
+            <li><a href="#profile-section">Profile Image</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content area -->
+    <main role="main">
+        <!-- Form with explicit label association -->
+        <section id="search-section">
+            <h2>Search Directory</h2>
+            <form role="search">
+                <label for="student-search">Search by Student Name or Roll Number:</label><br>
+                <input type="text" id="student-search" name="query" placeholder="e.g., 2610990645">
+                <button type="submit" aria-label="Submit search query">Search</button>
+            </form>
+        </section>
+
+        <br>
+
+        <!-- Image with meaningful alt description -->
+        <section id="profile-section">
+            <h2>Department Profile</h2>
+            <img src="https://via.placeholder.com/300x150" alt="Students attending Introduction to Web Technology lab session" width="300" height="150">
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p> 2026 Accessible Campus System</p>
+    </footer>
+</body>
+</html>
