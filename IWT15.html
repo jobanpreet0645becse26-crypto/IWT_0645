@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive News Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 2vw;
+            background-color: #f4f4f4;
+        }
+
+        /* Default layout: 1 column for mobile screens */
+        .news-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .news-card {
+            background-color: white;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        /* Breakpoint: 2 columns for screens wider than 600px (Tablets & Desktops) */
+        @media (min-width: 600px) {
+            .news-container {
+                flex-direction: row;
+            }
+            .news-card {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Daily News Portal</h1>
+
+    <div class="news-container">
+        <div class="news-card">
+            <h3>Campus News</h3>
+            <p>Annual sports meet dates announced for this semester.</p>
+        </div>
+        <div class="news-card">
+            <h3>Tech Update</h3>
+            <p>Introduction to Web Technology lab practicals in progress.</p>
+        </div>
+    </div>
+</body>
+</html>

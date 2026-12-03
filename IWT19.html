@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Portal - Bootstrap</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+
+    <!-- Bootstrap Navbar -->
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <span class="navbar-brand">Student Portal</span>
+            <span class="text-white">IWT (26CSE0106)</span>
+        </div>
+    </nav>
+
+    <!-- Main Grid Container -->
+    <div class="container my-4">
+        <div class="row g-3">
+            <!-- Student Profile Card Component -->
+            <div class="col-12 col-md-4">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-primary text-white">Profile</div>
+                    <div class="card-body">
+                        <h5 class="card-title">Jobanpreet Singh</h5>
+                        <p class="card-text">Roll No: 2610990645</p>
+                        <p class="card-text text-muted">Course: Introduction to Web Technology</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Component inside Card -->
+            <div class="col-12 col-md-8">
+                <div class="card shadow-sm">
+                    <div class="card-header bg-secondary text-white">Submit Lab Query</div>
+                    <div class="card-body">
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label">Subject</label>
+                                <input type="text" class="form-control" value="IWT Lab Practical Query">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Query Details</label>
+                                <textarea class="form-control" rows="2" placeholder="Write query here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Submit Form</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

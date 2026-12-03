@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo-classes and Pseudo-elements</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        /* Pseudo-element ::before to add content before heading text */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element ::after to add content after heading text */
+        h2::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* Button default style */
+        .my-btn {
+            background-color: lightgray;
+            color: black;
+            padding: 10px 20px;
+            border: 1px solid gray;
+            cursor: pointer;
+        }
+
+        /* Pseudo-class :hover applied when the user points mouse over button */
+        .my-btn:hover {
+            background-color: #007bff;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h2>Student Profile</h2>
+    <p>Name: Jobanpreet Singh | Roll No: 2610990645</p>
+    <p>Course: Introduction to Web Technology</p>
+
+    <!-- Hover over this button to test the pseudo-class -->
+    <button class="my-btn">Hover Over Me</button>
+</body>
+</html>
